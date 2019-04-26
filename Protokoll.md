@@ -13,7 +13,7 @@
 - Unterschiedliche Kalender und Todo-Listen/Planer Apps ausprobieren
 - Gute Features dokumentieren
 - Aus unserer Sicht fehlende Features dokumentieren
-- 
+
 # 12.04.2019
 - Todo-Liste (angelehnt an Todoist) plus Kalender mit Templates
 - Templates enthalten keine Aufgaben aus der Todo-Liste, sondern erhalten eigene Aufgaben
